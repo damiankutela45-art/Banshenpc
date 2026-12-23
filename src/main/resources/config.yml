@@ -1,0 +1,27 @@
+# Testowy NPC kowal. Po pierwszym uruchomieniu możesz edytować teksty.
+npcs:
+  '1':
+    name: Kowal
+    skin: ''
+    start: intro
+    nodes:
+      intro:
+        lines:
+          - "Cześć graczu!"
+          - "Zepsułem sobie kilof. Pomożesz mi?"
+        answers:
+          a:
+            text: "Co mam zrobić?"
+            next: prosba
+          b:
+            text: "Nie mogę teraz."
+            next: odmowa
+      prosba:
+        lines:
+          - "O, to świetnie!"
+          - "Przynieś mi diamentowy kilof, a obdarzę cię prezentami."
+        answers: {}
+      odmowa:
+        lines:
+          - "Rozumiem. Wróć, gdy będziesz mieć czas."
+        answers: {}
