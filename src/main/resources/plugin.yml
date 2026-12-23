@@ -1,0 +1,12 @@
+name: Bnpc
+version: '${version}'
+main: pl.bnpc.plugin.BnpcPlugin
+api-version: '1.21.11'
+depend: [Citizens]
+commands:
+  bnpc:
+    description: Tworzy i konfiguruje NPC Bnpc
+    usage: /bnpc <numer> [skin <nick>|name <nazwa>|text <dialog>|odp <klucz> <tekst>|delete|test]
+permissions:
+  bnpc.admin:
+    default: op
